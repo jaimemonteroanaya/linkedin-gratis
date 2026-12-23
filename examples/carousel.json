@@ -1,0 +1,10 @@
+{
+  "footer": "linkedin-gratis",
+  "accent": "#0A66C2",
+  "slides": [
+    {"title": "3 checks before you publish on LinkedIn", "body": ["Two minutes, no paid tools"]},
+    {"title": "1. Do the first two lines work alone?", "body": ["That is all people see before \"see more\"", "If they need context, rewrite them"]},
+    {"title": "2. Is there a real detail?", "body": ["A number, a name or a moment", "\"Many lessons\" is not one"]},
+    {"title": "3. Does the ending ask for something?", "body": ["One clear question", "Not just \"Thoughts?\""]}
+  ]
+}
